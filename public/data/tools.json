@@ -1,0 +1,787 @@
+{
+  "updated": "2026-12-22",
+  "notes": "Prices are US dollars before tax and vary by region. 'Not confirmed' means no reliable source was found. No tool was tested hands-on.",
+  "uses": [
+    {
+      "id": "text-to-video",
+      "name": "Text to video",
+      "free": {
+        "tool": "google-flow",
+        "why": "The most useful free daily allowance found, with sound."
+      },
+      "paid": {
+        "tool": "runway",
+        "why": "One plan lets you compare many models."
+      }
+    },
+    {
+      "id": "image-to-video",
+      "name": "Image to video",
+      "free": {
+        "tool": "google-flow",
+        "why": "Start images are included in the free allowance."
+      },
+      "paid": {
+        "tool": "kling",
+        "why": "Clips up to 30 seconds, at $8.80 a month."
+      }
+    },
+    {
+      "id": "video-to-video",
+      "name": "Video to video",
+      "free": {
+        "tool": "google-flow",
+        "why": "Short edits are reported to be included free, outside the EEA, UK and Switzerland."
+      },
+      "paid": {
+        "tool": "runway",
+        "why": "Includes Aleph 2 and other editing models."
+      }
+    },
+    {
+      "id": "avatar-lipsync",
+      "name": "Talking avatars and lip sync",
+      "free": {
+        "tool": "heygen",
+        "why": "Three watermarked one-minute videos a month."
+      },
+      "paid": {
+        "tool": "heygen",
+        "why": "Creator removes the watermark and allows commercial use."
+      }
+    },
+    {
+      "id": "consistency",
+      "name": "Consistent characters and scenes",
+      "free": {
+        "tool": "google-flow",
+        "why": "Characters are included in the free allowance."
+      },
+      "paid": {
+        "tool": "kling",
+        "why": "Accepts the most character references of the paid picks."
+      }
+    },
+    {
+      "id": "editing",
+      "name": "Editing",
+      "free": {
+        "tool": "davinci-resolve",
+        "why": "A full editor at no cost."
+      },
+      "paid": {
+        "tool": "davinci-resolve-studio",
+        "why": "A single $295 payment instead of a subscription."
+      }
+    },
+    {
+      "id": "captions",
+      "name": "Captions",
+      "free": {
+        "tool": "subtitle-edit",
+        "why": "Automatic captions with no usage cap."
+      },
+      "paid": {
+        "tool": "davinci-resolve-studio",
+        "why": "Captions are made inside the editor."
+      }
+    },
+    {
+      "id": "upscaling",
+      "name": "Upscaling",
+      "free": {
+        "tool": "video2x",
+        "why": "Free, with a Windows installer."
+      },
+      "paid": {
+        "tool": "davinci-resolve-studio",
+        "why": "Super Scale is part of the same purchase."
+      }
+    },
+    {
+      "id": "background-removal",
+      "name": "Background removal",
+      "free": {
+        "tool": "robust-video-matting",
+        "why": "Free, for footage of people."
+      },
+      "paid": {
+        "tool": "davinci-resolve-studio",
+        "why": "Magic Mask is part of the same purchase."
+      }
+    },
+    {
+      "id": "voiceover",
+      "name": "Voiceover",
+      "free": {
+        "tool": "elevenlabs",
+        "why": "About ten minutes of speech a month, for non-commercial practice."
+      },
+      "paid": {
+        "tool": "elevenlabs",
+        "why": "Starter adds commercial rights for $6 a month."
+      }
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "free": {
+        "tool": "youtube-audio-library",
+        "why": "Free, and safe to monetise on YouTube."
+      },
+      "paid": {
+        "tool": "elevenlabs",
+        "why": "Starter includes commercial music use."
+      }
+    },
+    {
+      "id": "sound-effects",
+      "name": "Sound effects",
+      "free": {
+        "tool": "youtube-audio-library",
+        "why": "Free, and safe to monetise on YouTube."
+      },
+      "paid": {
+        "tool": "elevenlabs",
+        "why": "Covered by the same Starter plan."
+      }
+    }
+  ],
+  "tools": [
+    {
+      "id": "google-flow",
+      "name": "Google Flow",
+      "url": "https://labs.google/fx/tools/flow",
+      "uses": [
+        "text-to-video",
+        "image-to-video",
+        "video-to-video",
+        "consistency"
+      ],
+      "strengths": "Best free allowance found; Omni Flash 1.2 and Veo 3.1 Lite with sound, start images, characters and scene building.",
+      "limits": "Non-subscribers may be blocked from video about 2 to 5 PM UTC. Age 18+. Editing uploaded video is unavailable in the EEA, UK and Switzerland. Extending and upscaling are paid.",
+      "clipLength": "3 to 10 s free, up to 15 s paid; Veo 3.1 Lite 4, 6 or 8 s",
+      "resolution": "360p or 720p; 1080p upscale for subscribers, 4K on Ultra",
+      "price": "Free; AI Plus $4.99, AI Pro $19.99, AI Ultra from $99.99 a month (US)",
+      "freeTier": "50 credits a day, no rollover: about 16 s at 720p or 50 s at 360p",
+      "api": "No for Flow itself; use the Gemini API",
+      "commercialUse": "Not confirmed for free use. Google says it won't claim ownership; its Terms of Service apply.",
+      "sources": [
+        {
+          "title": "Flow credits (Google)",
+          "url": "https://support.google.com/flow/answer/16526234?hl=en"
+        },
+        {
+          "title": "Get started with Flow (Google)",
+          "url": "https://support.google.com/flow/answer/16353333?hl=en&co=GENIE.Platform%3DDesktop"
+        },
+        {
+          "title": "Flow plan prices (Fello AI)",
+          "url": "https://felloai.com/google-flow/"
+        },
+        {
+          "title": "Flow free features (SaaS CRM Review)",
+          "url": "https://saascrmreview.com/google-flow-free/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gemini-api",
+      "name": "Gemini API (Omni Flash 1.2)",
+      "url": "https://ai.google.dev/gemini-api/docs/omni",
+      "uses": [
+        "text-to-video",
+        "image-to-video",
+        "video-to-video",
+        "consistency"
+      ],
+      "strengths": "Low price per second, sound included, and one model for generating, editing and extending.",
+      "limits": "Uploaded clips for editing must be 10 s or less. No negative-prompt field. Some regional limits on editing.",
+      "clipLength": "3 to 15 s",
+      "resolution": "360p, 720p; 1080p and 4K are upscaled",
+      "price": "$0.07 per second at 720p",
+      "freeTier": "None for video",
+      "api": "Yes",
+      "commercialUse": "Not confirmed; check the Gemini API terms",
+      "sources": [
+        {
+          "title": "Omni 1.2 announcement (Google)",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+        },
+        {
+          "title": "Omni API guide (Google)",
+          "url": "https://ai.google.dev/gemini-api/docs/omni"
+        }
+      ],
+      "checked": "2026-12-22",
+      "manual": false
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "url": "https://runway.com",
+      "uses": [
+        "text-to-video",
+        "image-to-video",
+        "video-to-video",
+        "consistency",
+        "upscaling"
+      ],
+      "strengths": "One subscription covers many companies' models, so it suits side-by-side comparison. Aleph 2 edits existing video.",
+      "limits": "Credits run out quickly: 625 credits is about 52 s of Gen-4.5. Standard and Pro credits do not roll over.",
+      "clipLength": "Depends on model; Aleph 2 up to 30 s",
+      "resolution": "Depends on model; 4K upscaling on paid plans",
+      "price": "Standard $15, Pro $35, Max $95 a month; $12, $28, $76 billed yearly",
+      "freeTier": "125 credits once, selected models only",
+      "api": "Yes, pay as you go at $0.01 per credit",
+      "commercialUse": "Yes; Runway's help page sets no non-commercial limit and does not separate free from paid",
+      "sources": [
+        {
+          "title": "Plans (Runway)",
+          "url": "https://runway.com/pricing"
+        },
+        {
+          "title": "API prices (Runway)",
+          "url": "https://docs.dev.runwayml.com/guides/pricing/"
+        },
+        {
+          "title": "Commercial use (Runway)",
+          "url": "https://help.runwayml.com/hc/en-us/articles/21668707517587-Can-I-use-the-content-I-made-in-Runway-for-commercial-purposes"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "url": "https://kling.ai",
+      "uses": [
+        "text-to-video",
+        "image-to-video",
+        "video-to-video",
+        "consistency"
+      ],
+      "strengths": "Long single clips and strong character references: up to 7 Elements and 15 reference files in version 4.0.",
+      "limits": "No monthly credits on the free plan. No published in-app credit rate for 4.0 was found.",
+      "clipLength": "3 to 30 s (4.0); up to 45 s (4.5 Preview)",
+      "resolution": "720p or 1080p (4.0)",
+      "price": "Standard $8.80 a month for 660 credits; first month $6.99",
+      "freeTier": "Free Basic plan, promotional credits only, watermarked",
+      "api": "Yes; also sold through the Runway API",
+      "commercialUse": "Paid plans only; Basic is not for commercial use",
+      "sources": [
+        {
+          "title": "Plans and credits (Kling)",
+          "url": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide"
+        },
+        {
+          "title": "Kling pricing (AI Business Weekly)",
+          "url": "https://aibusinessweekly.net/p/kling-ai-pricing"
+        },
+        {
+          "title": "Character references (Melius)",
+          "url": "https://www.melius.com/blog/best-ai-video-generators-consistent-characters"
+        },
+        {
+          "title": "Generator comparison (KextCache)",
+          "url": "https://kextcache.com/best-ai-video-generator/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "dreamina-seedance",
+      "name": "Dreamina (Seedance 2.5)",
+      "url": "https://dreamina.capcut.com",
+      "uses": [
+        "text-to-video",
+        "image-to-video",
+        "video-to-video",
+        "consistency"
+      ],
+      "strengths": "Handled every edit in Everypixel's six-model test, and ranks near the top of video-editing leaderboards.",
+      "limits": "One of the more expensive models per second. Free credits may cover only the older Seedance 2.0.",
+      "clipLength": "Up to 30 s",
+      "resolution": "480p to 4K",
+      "price": "Basic $15 a month, $5 first month (US)",
+      "freeTier": "120 credits a day (US), watermarked; under one 5 s clip of 2.5 at 720p",
+      "api": "Yes, through BytePlus or the Runway API",
+      "commercialUse": "Dreamina's terms are reported to bar commercial use; check before publishing",
+      "sources": [
+        {
+          "title": "Using Seedance (Aliteq)",
+          "url": "https://aliteq.com/how-to-use-seedance"
+        },
+        {
+          "title": "Six-model edit test (Everypixel)",
+          "url": "https://journal.everypixel.com/6-video-editing-models"
+        },
+        {
+          "title": "API prices (Runway)",
+          "url": "https://docs.dev.runwayml.com/guides/pricing/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wan-3",
+      "name": "Wan 3.0 (Alibaba)",
+      "url": "https://docs.dev.runwayml.com/guides/pricing/",
+      "uses": [
+        "video-to-video"
+      ],
+      "strengths": "First on both public video-editing leaderboards in a 1 November check, at a moderate price.",
+      "limits": "Closed model. Input plus output must fit in 30 s, and both are billed.",
+      "clipLength": "30 s total, input plus output",
+      "resolution": "480p, 720p, 1080p",
+      "price": "From $0.05 per second at 480p, $0.10 at 720p, $0.20 at 1080p",
+      "freeTier": "Not confirmed",
+      "api": "Yes, including through the Runway API",
+      "commercialUse": "Through the Runway API, yes, under Runway's terms",
+      "sources": [
+        {
+          "title": "Video editing ranking (The AI Live Show)",
+          "url": "https://theailiveshow.com/leaderboard/video-editing/"
+        },
+        {
+          "title": "API prices (Runway)",
+          "url": "https://docs.dev.runwayml.com/guides/pricing/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wan-2-2-local",
+      "name": "Wan 2.2 (runs on your PC)",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "uses": [
+        "text-to-video",
+        "image-to-video"
+      ],
+      "strengths": "Unlimited and free, no watermark, and nothing leaves your computer.",
+      "limits": "Needs a 24 GB graphics card even for the smaller 5B model, plus technical setup. No sound in the main models.",
+      "clipLength": "About 5 s",
+      "resolution": "Up to 720p",
+      "price": "Free (your own hardware and power)",
+      "freeTier": "Unlimited",
+      "api": "Runs locally; no hosted API needed",
+      "commercialUse": "Yes, Apache 2.0 licence",
+      "sources": [
+        {
+          "title": "Open models compared (LTX)",
+          "url": "https://ltx.io/compare/open-weights-video-models"
+        },
+        {
+          "title": "Local model requirements (KextCache)",
+          "url": "https://kextcache.com/best-ai-video-generator/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ltx-2-5-local",
+      "name": "LTX-2.5 (runs on your PC)",
+      "url": "https://ltx.io",
+      "uses": [
+        "text-to-video",
+        "image-to-video"
+      ],
+      "strengths": "Open model with sound and native 4K.",
+      "limits": "Needs 32 GB or more of graphics memory.",
+      "clipLength": "Set automatically; maximum not confirmed",
+      "resolution": "Up to 4K",
+      "price": "Free locally; hosted API $0.09 to $0.39 per second",
+      "freeTier": "Free to run for companies under $10M yearly revenue",
+      "api": "Yes",
+      "commercialUse": "Yes under $10M yearly revenue; paid agreement above that",
+      "sources": [
+        {
+          "title": "Open models compared (LTX)",
+          "url": "https://ltx.io/compare/open-weights-video-models"
+        },
+        {
+          "title": "Generator comparison (Tech Journal)",
+          "url": "https://techjournal.org/best-ai-video-generators"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "url": "https://www.heygen.com",
+      "uses": [
+        "avatar-lipsync",
+        "voiceover",
+        "consistency"
+      ],
+      "strengths": "Easiest route to a talking presenter: 500+ avatars and 30+ languages.",
+      "limits": "Free videos are watermarked. Credit use per minute is not published on the pricing page.",
+      "clipLength": "1 min free; up to 30 min on Creator",
+      "resolution": "1080p; 4K from Pro",
+      "price": "Creator $29 a month ($24 billed yearly), 600 credits",
+      "freeTier": "3 videos a month, up to 1 min each",
+      "api": "Yes, from $5 pay as you go",
+      "commercialUse": "Paid plans and API only. Free videos must be re-rendered after upgrading.",
+      "sources": [
+        {
+          "title": "Pricing (HeyGen)",
+          "url": "https://www.heygen.com/pricing"
+        },
+        {
+          "title": "FAQ (HeyGen)",
+          "url": "https://www.heygen.com/faq"
+        },
+        {
+          "title": "Commercial use (HeyGen)",
+          "url": "https://www.heygen.com/blog/can-i-use-ai-video-commercially"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "sync",
+      "name": "Sync",
+      "url": "https://sync.so",
+      "uses": [
+        "avatar-lipsync"
+      ],
+      "strengths": "Re-syncs lips in footage you already have to new audio.",
+      "limits": "Usage is billed on top of the monthly plan. Not a full avatar maker.",
+      "clipLength": "1 min on Hobbyist, 5 min on Creator",
+      "resolution": "Not confirmed",
+      "price": "Hobbyist $5, Creator $19 a month, plus $0.05 to $0.13 per second",
+      "freeTier": "Reported as 3 clips a month up to 15 s",
+      "api": "Yes",
+      "commercialUse": "Not confirmed",
+      "sources": [
+        {
+          "title": "Pricing (Sync)",
+          "url": "https://sync.so/pricing"
+        },
+        {
+          "title": "Lip sync tools (DocumentaryTube)",
+          "url": "https://www.documentarytube.com/blog/ai-lip-sync-tools/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "davinci-resolve",
+      "name": "DaVinci Resolve 21 (free)",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "uses": [
+        "editing"
+      ],
+      "strengths": "Professional editing, colour and sound in one free desktop app.",
+      "limits": "Takes time to learn. Automatic subtitles, Magic Mask, Super Scale and voice isolation need Studio.",
+      "clipLength": "No limit found",
+      "resolution": "Up to Ultra HD 4K at 60 fps",
+      "price": "Free",
+      "freeTier": "The app itself is free",
+      "api": "Not needed",
+      "commercialUse": "Not confirmed; check the licence",
+      "sources": [
+        {
+          "title": "Resolve Studio (Blackmagic)",
+          "url": "https://blackmagicdesign.com/products/davinciresolve/studio"
+        },
+        {
+          "title": "AI tools, free or Studio (DaVinci Resolve Club)",
+          "url": "https://davinciresolveclub.com/davinci-resolve-21-ai-tools/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "davinci-resolve-studio",
+      "name": "DaVinci Resolve Studio 21",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio",
+      "uses": [
+        "editing",
+        "captions",
+        "upscaling",
+        "background-removal"
+      ],
+      "strengths": "One purchase adds automatic subtitles, Magic Mask, Super Scale and voice isolation.",
+      "limits": "Benefits from a good graphics card, and takes time to learn.",
+      "clipLength": "No limit found",
+      "resolution": "Above 4K",
+      "price": "$295 once",
+      "freeTier": "None; use the free edition",
+      "api": "Not needed",
+      "commercialUse": "Not confirmed; check the licence",
+      "sources": [
+        {
+          "title": "Resolve Studio (Blackmagic)",
+          "url": "https://blackmagicdesign.com/products/davinciresolve/studio"
+        },
+        {
+          "title": "AI tools, free or Studio (DaVinci Resolve Club)",
+          "url": "https://davinciresolveclub.com/davinci-resolve-21-ai-tools/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "url": "https://www.capcut.com",
+      "uses": [
+        "editing",
+        "captions",
+        "background-removal"
+      ],
+      "strengths": "Quick to learn, and good for short vertical videos.",
+      "limits": "CapCut's own pages disagree on whether auto captions are free. Prices vary by region.",
+      "clipLength": "Not confirmed",
+      "resolution": "Sources disagree on the free export limit",
+      "price": "Pro $19.99 a month or $179.99 a year (US)",
+      "freeTier": "Basic editing; often no watermark if you avoid Pro features and the end clip",
+      "api": "Not confirmed",
+      "commercialUse": "Not confirmed; stock media has its own licence",
+      "sources": [
+        {
+          "title": "CapCut Pro review (Techpresso)",
+          "url": "https://academy.techpresso.co/reviews/is-capcut-pro-worth-it"
+        },
+        {
+          "title": "Free captions check (BurnCaps)",
+          "url": "https://burncaps.app/capcut-auto-captions-free"
+        },
+        {
+          "title": "Watermarks (CapCut)",
+          "url": "https://www.capcut.com/resource/capcut-no-watermark"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "subtitle-edit",
+      "name": "Subtitle Edit with Whisper",
+      "url": "https://github.com/SubtitleEdit/subtitleedit",
+      "uses": [
+        "captions"
+      ],
+      "strengths": "Free automatic captions with no usage cap; works offline after the first download.",
+      "limits": "A separate desktop app. It makes a caption file that you then import into your editor.",
+      "clipLength": "No limit found",
+      "resolution": "Not applicable",
+      "price": "Free",
+      "freeTier": "Unlimited",
+      "api": "Not needed",
+      "commercialUse": "Yes, MIT licence",
+      "sources": [
+        {
+          "title": "Subtitle Edit review (PromptQuorum)",
+          "url": "https://www.promptquorum.com/power-local-llm/subtitle-edit-review"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "video2x",
+      "name": "Video2X",
+      "url": "https://github.com/k4yt3x/video2x",
+      "uses": [
+        "upscaling"
+      ],
+      "strengths": "Free upscaling and smoother motion, with a Windows installer.",
+      "limits": "Needs a Vulkan graphics card and can be slow. Windows and Linux; no Mac installer.",
+      "clipLength": "No limit found",
+      "resolution": "Set by you",
+      "price": "Free",
+      "freeTier": "Unlimited",
+      "api": "Runs locally",
+      "commercialUse": "Not confirmed for output; the software is AGPL-3.0",
+      "sources": [
+        {
+          "title": "Video2X (GitHub)",
+          "url": "https://github.com/k4yt3x/video2x"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "topaz-video",
+      "name": "Topaz Video",
+      "url": "https://www.topazlabs.com",
+      "uses": [
+        "upscaling"
+      ],
+      "strengths": "Specialist video upscaler, for when upscaling is your main job.",
+      "limits": "Costly for occasional use. No free trial listed.",
+      "clipLength": "Not confirmed",
+      "resolution": "Not confirmed",
+      "price": "$59 a month, or $299 a year upfront (Personal)",
+      "freeTier": "None",
+      "api": "Not confirmed",
+      "commercialUse": "Personal covers organisations under $1M yearly revenue; Pro above that",
+      "sources": [
+        {
+          "title": "Topaz pricing (Magic Hour)",
+          "url": "https://magichour.ai/blog/topaz-video-ai-pricing"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "robust-video-matting",
+      "name": "Robust Video Matting",
+      "url": "https://github.com/PeterL1n/RobustVideoMatting",
+      "uses": [
+        "background-removal"
+      ],
+      "strengths": "Removes the background behind people with no green screen, using a free Google Colab page.",
+      "limits": "Designed for people only. Needs a few technical steps.",
+      "clipLength": "No limit found",
+      "resolution": "HD and 4K",
+      "price": "Free",
+      "freeTier": "Unlimited on your PC; Colab has its own limits",
+      "api": "Runs locally",
+      "commercialUse": "Not confirmed for output; the software is GPL-3.0",
+      "sources": [
+        {
+          "title": "Robust Video Matting (GitHub)",
+          "url": "https://github.com/PeterL1n/RobustVideoMatting"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io",
+      "uses": [
+        "voiceover",
+        "music",
+        "sound-effects"
+      ],
+      "strengths": "Voice, sound effects and music from one account.",
+      "limits": "All three draw on the same credits. Paid use of Beta features is also non-commercial.",
+      "clipLength": "Not confirmed",
+      "resolution": "Not applicable",
+      "price": "Starter $6 a month (30,000 credits); Creator $22",
+      "freeTier": "10,000 credits a month, about 10 min of speech",
+      "api": "Yes, on the free plan too",
+      "commercialUse": "From Starter up. Free output is non-commercial and must credit ElevenLabs.",
+      "sources": [
+        {
+          "title": "Pricing (ElevenLabs)",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "title": "Publishing rights (ElevenLabs)",
+          "url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
+        },
+        {
+          "title": "ElevenLabs pricing (Fello AI)",
+          "url": "https://felloai.com/elevenlabs-pricing/"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "kokoro",
+      "name": "Kokoro 82M",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "uses": [
+        "voiceover"
+      ],
+      "strengths": "Free voiceover you may use commercially. Small model, 54 voices, 8 languages.",
+      "limits": "Runs on your PC, so it needs setup.",
+      "clipLength": "Not confirmed",
+      "resolution": "Not applicable",
+      "price": "Free",
+      "freeTier": "Unlimited",
+      "api": "Runs locally",
+      "commercialUse": "Yes, Apache 2.0 licence",
+      "sources": [
+        {
+          "title": "Kokoro (Hugging Face)",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "youtube-audio-library",
+      "name": "YouTube Audio Library",
+      "url": "https://support.google.com/youtube/answer/3376882?hl=en",
+      "uses": [
+        "music",
+        "sound-effects"
+      ],
+      "strengths": "Ready-made music and effects that Content ID won't claim on YouTube.",
+      "limits": "Not AI-made. YouTube gives no guidance on use outside YouTube.",
+      "clipLength": "Varies",
+      "resolution": "Not applicable",
+      "price": "Free",
+      "freeTier": "All of it, with a YouTube channel",
+      "api": "No",
+      "commercialUse": "Can be monetised on YouTube. Creative Commons tracks need credit.",
+      "sources": [
+        {
+          "title": "Audio Library (YouTube)",
+          "url": "https://support.google.com/youtube/answer/3376882?hl=en"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "url": "https://suno.com",
+      "uses": [
+        "music"
+      ],
+      "strengths": "Full songs with vocals.",
+      "limits": "Few or no downloads on the free plan. Paying later does not automatically license earlier free songs.",
+      "clipLength": "Not confirmed",
+      "resolution": "Not applicable",
+      "price": "Pro $8, Premier $24 a month",
+      "freeTier": "50 credits a day; downloads limited to occasional trials",
+      "api": "Not confirmed",
+      "commercialUse": "Paid plans only",
+      "sources": [
+        {
+          "title": "Pricing (Suno)",
+          "url": "https://suno.com/pricing"
+        },
+        {
+          "title": "Downloads (Suno)",
+          "url": "https://help.suno.com/en/articles/13876865"
+        },
+        {
+          "title": "Song rights (Suno)",
+          "url": "https://help.suno.com/en/articles/2425729"
+        }
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ace-step",
+      "name": "ACE-Step 1.5 (runs on your PC)",
+      "url": "https://github.com/ACE-Step/ACE-Step-1.5",
+      "uses": [
+        "music"
+      ],
+      "strengths": "Free local music, from 10 s to 10 min.",
+      "limits": "Needs setup. Check that results are original.",
+      "clipLength": "10 s to 10 min",
+      "resolution": "Not applicable",
+      "price": "Free",
+      "freeTier": "Unlimited",
+      "api": "Runs locally",
+      "commercialUse": "MIT licence; check that each result is original",
+      "sources": [
+        {
+          "title": "ACE-Step 1.5 (GitHub)",
+          "url": "https://github.com/ACE-Step/ACE-Step-1.5"
+        }
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

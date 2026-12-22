@@ -1,0 +1,203 @@
+// Each lesson: a few short paragraphs, an example, one hands-on exercise and a checklist.
+// "try" opens the prompt page or another view with the exercise filled in.
+export const LEVELS = [
+  { id: 1, name: 'AI video basics and simple prompts' },
+  { id: 2, name: 'Camera, lighting, motion and style' },
+  { id: 3, name: 'Image to video and consistent characters' },
+  { id: 4, name: 'Multi-shot stories with voice, music and sound' },
+  { id: 5, name: 'Finished projects' },
+];
+
+export const LESSONS = [
+  {
+    id: 'l1-1', level: 1, title: 'What an AI video tool does', minutes: 5,
+    text: [
+      'You type a description and the tool invents a short clip that fits it. It isn\'t searching for footage. It makes every frame up, so anything you leave out is decided for you.',
+      'Clips are short, usually a few seconds. Longer videos are made by joining several clips, which is why this lab teaches shots before stories.',
+      'The same prompt gives a different clip each time. One bad result doesn\'t prove a prompt is bad, so try twice before you judge it.',
+    ],
+    example: { weak: 'A dog', strong: 'Medium shot, static camera. A small brown terrier with one folded ear shakes water off its coat on a wooden pier. Lighting: soft overcast daylight.', why: 'The second prompt answers who, what, where, how it is filmed and what the light does.' },
+    exercise: 'Make your first practice preview from the prompt below. Then change "Medium shot" to "Wide shot" and make another.',
+    try: { to: 'playground', label: 'Open in the playground', fields: { subject: 'a small brown terrier with one folded ear', action: 'shakes water off its coat', setting: 'on a wooden pier', shot: 'Medium shot', camera: 'static camera', lighting: 'soft overcast daylight' } },
+    checklist: ['I made two practice previews', 'I found both of them in the library', 'I can say what changed between them'],
+  },
+  {
+    id: 'l1-2', level: 1, title: 'Subject, action, setting', minutes: 8,
+    text: [
+      'Start every prompt with three things: who or what, doing what, and where. If those are clear, the rest is polish.',
+      'Use details a camera could see. "Lonely" is a feeling. "Sitting alone at a table set for two" is a picture.',
+      'Keep to one action. In a five-second clip, "she stands up, runs outside and drives away" usually turns into a blur.',
+    ],
+    example: { weak: 'A beautiful woman making amazing food', strong: 'An elderly baker with flour on her striped apron slides a tray of loaves into a stone oven in a small village bakery before sunrise.', why: '"Beautiful" and "amazing" give the tool nothing to draw. The apron, the tray and the oven do.' },
+    exercise: 'Write about someone doing a job you know well. Fill in only Subject, Action and Setting, then read what the coach says.',
+    try: { to: 'prompt', label: 'Start this prompt', fields: {} },
+    checklist: ['My subject has at least two visible details', 'There is only one action', 'The place and time of day are clear', 'I removed words such as "amazing" and "beautiful"'],
+  },
+  {
+    id: 'l1-3', level: 1, title: 'Your first real AI clip', minutes: 15,
+    text: [
+      'Now use a real tool. The Tools page shows a free pick for each job. Read its free limits first, because credits can run out quickly.',
+      'Copy your prompt, open the tool, choose the same shape and length, and generate. Download the clip and upload it here so you can score it.',
+      'Before you upload any photo or voice to a tool, ask yourself whether everyone in it has agreed. Also check whether the free plan lets you use the result for work.',
+    ],
+    example: { weak: 'Generating five times with five completely new prompts', strong: 'Generating twice with one prompt, scoring both, then changing one part', why: 'You learn more when you can tell what caused the difference.' },
+    exercise: 'Generate the bakery prompt in the free pick for text to video, upload the clip and give it scores.',
+    try: { to: 'playground', label: 'Open in the playground', tool: 'free', fields: { subject: 'an elderly baker with flour on her striped apron', action: 'slides a tray of loaves into a stone oven', setting: 'in a small village bakery before sunrise', shot: 'Medium shot', camera: 'static camera', lighting: 'warm firelight from the oven' } },
+    checklist: ['I checked the free limits before I started', 'I uploaded one real AI clip', 'I scored it on all the skills that apply', 'I wrote one thing that failed'],
+  },
+  {
+    id: 'l2-1', level: 2, title: 'Shot types and camera moves', minutes: 10,
+    text: [
+      'A shot type is how much we see. Wide shots show the place, medium shots show the action, and close-ups show feeling.',
+      'A camera move is how the view changes. A dolly moves the camera itself, so near things slide past far things. A zoom only enlarges the picture.',
+      'Give each clip one move. If the action is already busy, use a static camera.',
+    ],
+    example: { weak: 'The camera zooms and pans and flies around the man', strong: 'Close-up, slow dolly in. A fisherman ties a knot in a wet rope.', why: 'One small move toward one small action holds attention.' },
+    exercise: 'Make three practice previews of the same scene with "slow dolly in", "slow zoom in" and "static camera". Compare them.',
+    try: { to: 'playground', label: 'Open in the playground', fields: { subject: 'a fisherman in a yellow raincoat', action: 'ties a knot in a wet rope', setting: 'on a harbour beside the sea', shot: 'Medium shot', camera: 'slow dolly in', lighting: 'soft overcast daylight' } },
+    checklist: ['I made three versions that differ only in camera movement', 'I compared them side by side', 'I can explain how a dolly and a zoom differ'],
+  },
+  {
+    id: 'l2-2', level: 2, title: 'Lighting', minutes: 10,
+    text: [
+      'Light decides the mood and often the quality. Name where it comes from, which direction, and how hard or soft it is.',
+      'Backlight comes from behind and draws a bright edge. Side light shows shape and texture. Soft light flatters faces, and hard light makes strong shadows.',
+      'The time of day is a shortcut. "Golden hour" and "blue hour" each set the colour, direction and mood in two words.',
+    ],
+    example: { weak: 'Beautiful cinematic lighting', strong: 'Soft window light from the left, with the right side of the face in shadow', why: 'A camera crew could set up the second one.' },
+    exercise: 'Keep one scene and make it with golden hour, neon at night, and candlelight. Note which one fits the story best.',
+    try: { to: 'playground', label: 'Open in the playground', fields: { subject: 'a cyclist in a red jacket', action: 'waits beside an old bicycle', setting: 'on an empty city street', shot: 'Medium shot', camera: 'static camera', lighting: 'golden hour backlight' } },
+    checklist: ['My prompt names a light source', 'It also names a direction or a time of day', 'I compared at least two kinds of light', 'I saved a note about which one worked'],
+  },
+  {
+    id: 'l2-3', level: 2, title: 'Believable motion', minutes: 10,
+    text: [
+      'Tools struggle with hands, crowds, fast turns and objects that touch each other. Simple, slow and continuous actions look best.',
+      'Describe motion with a strong verb and a speed. "Slowly lifts the cup" is clearer than "is drinking coffee".',
+      'Add small movements nearby, such as steam, hair or leaves. They make a quiet clip feel alive.',
+    ],
+    example: { weak: 'Two people fighting in a crowd', strong: 'A boxer in blue wraps throws one slow practice punch, and dust drifts through the light.', why: 'One person, one movement and one small extra are easier to draw well.' },
+    exercise: 'Generate a clip with one slow action. Then change only Pacing and generate again.',
+    try: { to: 'playground', label: 'Open in the playground', tool: 'free', fields: { subject: 'a boxer with blue hand wraps', action: 'throws one slow practice punch', setting: 'in an old gym with dust in the air', shot: 'Medium shot', camera: 'static camera', lighting: 'hard light from a high window', pacing: 'slow motion' } },
+    checklist: ['There is one main movement', 'I used a specific verb', 'I looked at hands and feet frame by frame', 'I scored Motion honestly'],
+  },
+  {
+    id: 'l2-4', level: 2, title: 'Style and mood', minutes: 8,
+    text: [
+      'Style is how it looks: documentary, clay animation, a clean product commercial. Mood is how it feels. Name one of each.',
+      'Mixing styles, such as "realistic anime watercolour", usually gives mud.',
+      'Describe a look instead of naming a living artist, a film or a studio. It avoids copyright trouble and gives the tool more to work with.',
+    ],
+    example: { weak: 'In the style of a famous animation studio', strong: '2D hand-drawn animation with soft watercolour backgrounds and thin ink outlines. Mood: warm and nostalgic.', why: 'It describes the look you want without borrowing a name.' },
+    exercise: 'Take your best prompt so far and make it in two very different styles.',
+    try: { to: 'library', label: 'Pick a prompt from your library' },
+    checklist: ['My prompt has one style', 'It has one mood', 'It names no artist, film or brand'],
+  },
+  {
+    id: 'l3-1', level: 3, title: 'Start from an image', minutes: 12,
+    text: [
+      'Image to video uses your picture as the first frame. You control the look completely, and the tool only adds movement.',
+      'Because the picture already shows the subject, setting and light, the prompt should mostly say what moves: the subject, the camera and the background.',
+      'Use your own photo or an image you made. For a photo of a person, get their permission first.',
+    ],
+    example: { weak: 'A woman in a green coat standing in a park with trees and golden light', strong: 'She turns her head toward the camera and smiles slightly. Leaves drift behind her. Slow dolly in.', why: 'The image already shows the coat, the park and the light, so the prompt only describes motion.' },
+    exercise: 'Choose one image, set the mode to "Image to video", and make two clips that differ only in the movement you ask for.',
+    try: { to: 'playground', label: 'Open in the playground', tool: 'free', mode: 'image-to-video', fields: { subject: 'the subject', action: 'turns slowly toward the camera', camera: 'slow dolly in', pacing: 'slow and unhurried' } },
+    checklist: ['I have the right to use the image', 'My prompt describes movement, not the picture', 'The first frame still matches my image', 'I made two versions'],
+  },
+  {
+    id: 'l3-2', level: 3, title: 'Keep a character the same', minutes: 12,
+    text: [
+      'Tools don\'t remember your last clip. To get the same person twice, give the same information twice.',
+      'Write one precise character sentence with age, hair, clothes and one unusual feature. Paste it word for word into every prompt. Even swapping "coat" for "jacket" can change the person.',
+      'A reference image helps even more. Make one clear picture of the character and start every shot from it, or use the tool\'s own character feature.',
+    ],
+    example: { weak: 'Shot 1: a boy with a hat. Shot 2: the child runs.', strong: 'Both shots: "a ten-year-old boy with curly black hair, a yellow knitted hat and a green backpack"', why: 'The repeated sentence is the character.' },
+    exercise: 'Write a character sentence and generate a wide shot and a close-up with it. Compare the face, hair and clothes.',
+    try: { to: 'playground', label: 'Open in the playground', tool: 'free', fields: { subject: 'a ten-year-old boy with curly black hair, a yellow knitted hat and a green backpack', action: 'looks up at the falling snow', setting: 'in a quiet pine forest', shot: 'Wide shot', camera: 'static camera', lighting: 'soft overcast daylight' } },
+    checklist: ['My character sentence has at least four visible details', 'I used exactly the same words in both prompts', 'I compared the clips side by side', 'I scored Consistency'],
+  },
+  {
+    id: 'l4-1', level: 4, title: 'Plan a story in shots', minutes: 12,
+    text: [
+      'A story needs three things: someone who wants something, a change, and an ending. Four to six shots are enough.',
+      'Vary the framing. Go from wide to medium to close, so each cut shows something new.',
+      'Keep the character, place, light and style the same in every prompt. The storyboard does that for you.',
+    ],
+    example: { weak: 'Six beautiful shots of a city', strong: 'A courier wants to deliver a cake. It starts to rain. She arrives soaked, and the cake is perfect.', why: 'The second one makes us ask what happens next.' },
+    exercise: 'Make a storyboard for a 15-second reel, then edit every line until it sounds like you.',
+    try: { to: 'storyboard', label: 'Open the storyboard' },
+    checklist: ['Someone wants something', 'Something changes', 'No two neighbouring shots have the same framing', 'I read the script aloud and it fits the time'],
+  },
+  {
+    id: 'l4-2', level: 4, title: 'Voice, music and sound', minutes: 12,
+    text: [
+      'Viewers forgive a soft picture sooner than bad sound. Think in three layers: voice, music and effects.',
+      'People speak about two to two and a half words a second, so a 10-second shot holds about 20 to 25 words. Record the voice first and cut the pictures to it.',
+      'Only copy a real voice when that person has agreed. Check the licence of every music track, because "free to listen to" is not "free to use".',
+    ],
+    example: { weak: 'Add epic music', strong: 'Audio: rain on a metal roof, slow footsteps, one low piano note at the end. No speech.', why: 'It names each sound and when it happens.' },
+    exercise: 'Choose one silent clip. Add a voice line, one sound effect and quiet music with the free picks on the Tools page, then upload the new version.',
+    try: { to: 'tools', label: 'See voice and music tools' },
+    checklist: ['The voice is easy to understand over the music', 'One sound effect matches something on screen', 'I have the right to use every sound', 'I scored Audio'],
+  },
+  {
+    id: 'l4-3', level: 4, title: 'Join shots together', minutes: 15,
+    text: [
+      'Put your clips in order in a free editor. Cut the first and last half second of each clip, because that is where glitches often sit.',
+      'Cut on movement. If a hand starts to rise in one shot and finishes in the next, the join disappears.',
+      'Watch it once without sound and once without looking. If either one is confusing, fix that first. Then add captions.',
+    ],
+    example: { weak: 'Five full clips with a fancy transition between each', strong: 'Five trimmed clips with plain cuts and one continuous music track', why: 'Plain cuts and steady sound feel professional.' },
+    exercise: 'Attach a clip to every shot in a storyboard, press "Play story", and note where your attention drops.',
+    try: { to: 'storyboard', label: 'Open the storyboard' },
+    checklist: ['Every shot has a clip', 'I trimmed the starts and ends', 'The story is clear without sound', 'I scored Storytelling'],
+  },
+  {
+    id: 'l5-1', level: 5, title: 'Project: a short reel', minutes: 60,
+    text: [
+      'Make a vertical 9:16 video of about 15 seconds. The first second must show something surprising or unfinished.',
+      'Use big, simple framing, because most people watch on a phone. Add captions, since many watch without sound.',
+    ],
+    example: { weak: 'Opens with a logo and a greeting', strong: 'Opens with a cup already falling off a table', why: 'People decide whether to keep watching almost at once.' },
+    exercise: 'Plan, generate, edit and upload one finished reel.',
+    try: { to: 'storyboard', label: 'Start a reel storyboard', kind: 'reel' },
+    checklist: ['It is 9:16 and about 15 seconds', 'The first second makes you curious', 'It has captions', 'I uploaded and scored the finished video'],
+  },
+  {
+    id: 'l5-2', level: 5, title: 'Project: a product ad', minutes: 60,
+    text: [
+      'Show one product and one benefit in about 20 seconds. Use your own product or an invented one with no real logo.',
+      'Start from a real or generated product photo, so the shape and label stay the same. Add any text in your editor, because generated text is often misspelled.',
+      'An ad must be true. Don\'t show the product doing something it can\'t do.',
+    ],
+    example: { weak: 'Lists six features', strong: 'Shows cold water beading on the bottle, then one relieved sip', why: 'A viewer remembers one clear benefit.' },
+    exercise: 'Make a five-shot ad for a product of your own.',
+    try: { to: 'storyboard', label: 'Start an ad storyboard', kind: 'ad' },
+    checklist: ['It shows one benefit', 'The product looks the same in every shot', 'Text was added in the editor', 'I may use every brand and image in it, and the tool\'s plan allows business use'],
+  },
+  {
+    id: 'l5-3', level: 5, title: 'Project: an explainer', minutes: 90,
+    text: [
+      'Teach one idea in 30 to 60 seconds. Write the voice-over first, in the words you would use with a friend.',
+      'Show one picture for each sentence. If a sentence has no picture, cut it or rewrite it.',
+      'If you use a talking avatar, tell viewers that it is AI. Only use a real person\'s face or voice with their permission.',
+    ],
+    example: { weak: 'Explains everything about the economy', strong: 'Explains why bread rises, in five sentences', why: 'A small question can be fully answered.' },
+    exercise: 'Explain something you know well to someone who has never heard of it.',
+    try: { to: 'storyboard', label: 'Start an explainer storyboard', kind: 'explainer' },
+    checklist: ['It answers one question', 'Every sentence has a picture', 'I checked the facts', 'Someone else watched it and could repeat the idea'],
+  },
+  {
+    id: 'l5-4', level: 5, title: 'Project: a short film', minutes: 120,
+    text: [
+      'Tell a complete story in 45 to 90 seconds with one character, one place and one problem.',
+      'Generate two or three versions of each shot and choose the best. Keep the log up to date, so you know which prompts gave you the good ones.',
+      'Leave one quiet shot near the end. It gives the ending room to land.',
+    ],
+    example: { weak: 'A war between two galaxies', strong: 'A lighthouse keeper tries to fix the lamp before a boat arrives', why: 'A small story is one you can finish well.' },
+    exercise: 'Finish and score your film, then compare it with your first clip.',
+    try: { to: 'storyboard', label: 'Start a film storyboard', kind: 'film' },
+    checklist: ['The character looks the same throughout', 'There is a want, a change and an ending', 'Sound carries across the cuts', 'I compared it with my first clip', 'I wrote down what to learn next'],
+  },
+];
